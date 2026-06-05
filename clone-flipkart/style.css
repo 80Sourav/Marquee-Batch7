@@ -1,0 +1,130 @@
+*{
+    margin:8px;
+    padding: 0;
+    box-sizing: border-box;
+}
+.logo,.travel{
+    display:inline-block;
+    font-style: italic;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 10px;
+    height: 40px;
+    width: 120px;
+    text-align: center;
+    padding: 9px;
+
+}
+.logo{
+    background-color:#FFE500;
+    color: rgb(20, 19, 20);
+   
+}
+.travel{
+    background-color: rgb(233, 226, 226);
+    color: rgb(19, 19, 19);
+}
+.location{
+    display: inline-block;
+    margin-left: 70%;
+    font-weight: 500;
+}
+.medium input{
+    width: 83%;
+    height: 45px;
+    outline:none;
+    border : 2px solid rgb(0, 0, 255);
+    border-radius: 11px;
+    padding: 0px 10px;
+}
+
+.sp{
+    display: inline-block;
+    margin-left: 10px;
+    font-weight: 500;
+    font-size: medium;
+}
+.bottom .box{
+    display: inline-block;
+    width: 80px;
+    height: 40px;
+    background-color: rgb(210, 197, 197);
+
+    border-radius: 5px;
+}
+.image img{
+    display: inline-block;
+    width: 463px;
+    height: 230px;
+    border-radius: 15px;
+}
+.cont{
+    display: inline-block;
+    width: 100%;
+    background-color:rgb(249, 217, 105);
+    border-radius: 15px;
+    height: 380px;
+}
+.cont img{
+    display: inline-block;
+    width: 221px;
+    height: 260px;
+    border-radius: 15px;
+    margin-top: 20px;
+    margin-left: 30px;
+    margin-right: 12px;
+}
+
+
+.f1,.f2,.f3,.mail{
+    display: inline-block;
+    vertical-align: top;
+    margin-right: 150px;
+    font-size: small;
+   
+}
+.footer{
+    background-color: #19191a;
+    color: white;
+    margin-top: 20px;
+    padding: 20px;
+    font-family: Roboto, Arial, sans-serif;
+}
+.image2{
+    display: inline-block;
+    width: 92%;
+    height: 300px;
+    border-radius: 15px;
+    margin-left: 50px;
+    background-color:white;
+}
+.f4 ,.f5 ,.f6,.f7,.f8{
+    display: inline-block;
+    margin-left: 16px;
+}
+.h3{
+    width :2px;
+    height: 200px;
+    background-color: beige;
+    display: inline-block;
+}
+span{
+ font-family: Roboto, Arial, sans-serif;
+font-size: 16px;
+font-weight: 400;
+color: #878787;
+text-transform: uppercase;
+}
+ .bb{
+    display: inline-block;
+    width: 30px;
+    height: 20px;
+    background-color: rgb(232, 223, 223);
+    margin-left: 10px;
+}
+.f9{
+    display: inline-block;
+    margin-left: 220px;
+    margin-top: 20px;
+
+}

@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.parent{
+    width: 100vw;
+    height: 100vh;
+    width: 100%;
+    height: 800px;
+    background-color: aquamarine;
+    position: relative ;
+}
+.parent2{
+    width: 100vw;
+    height: 100vh;
+    width: 100%;
+    height: 800px;
+    background-color:rgba(191, 255, 0, 0.322);
+}
+
+.box{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    display: inline-block;
+    margin: -4px;
+}
+.static{
+        background-color: aqua;
+        left: 50px;
+        z-index:3;
+        /* iska devta html , sirf html ki sunta he */
+}
+.relative{
+        background-color: beige;
+        /* position: relative; */
+        /* top: 200px  ;   */
+        /* Position reservedd rehti he  */
+}
+.absolute{
+        background-color: lavender;
+        /* position: absolute; */
+        /* top: 50px; */
+        /* hawa me aajata he  */
+}
+.fixed{
+        background-color: yellow ;
+        /* position: fixed;
+        right: 450px; */
+        
+        /* Scroll karnege to fix rahega  */
+}
+.sticky{
+    background-color: cornflowerblue;
+    /* position: sticky;
+    top: 100px; */
+
+    /* srif apne parent div me rahega , fixed dusre parent me chala jata he */
+}

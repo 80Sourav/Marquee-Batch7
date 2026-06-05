@@ -1,0 +1,46 @@
+:root{
+    --parent:#f2dede; 
+    --drink:rgb(247, 151, 247);
+    --pizza:rgb(245, 245, 118);
+    --burger:rgb(90, 252, 90);
+}
+.parent{
+    width: 500px;
+    height: 400px;
+    background-color: var(--parent,#eee);
+}
+.Drink{
+    width: 400px;
+    height: 100px;
+    border: 2px solid black;
+    overflow: auto;
+}
+.Pizza{
+    width: 400px;
+    height: 100px;
+    border: 2px solid black;
+}
+.Burger{
+    width: 400px;
+    height: 100px;
+    border: 2px solid black;
+}
+.drink{
+    background-color: var(--drink);
+     border: 2px solid black;
+
+}
+.pizza{
+     border: 2px solid black;
+    background-color: var(--pizza);
+}
+.burger{
+    background-color: var(--burger);
+     border: 2px solid black;
+}
+.kunafa img{
+    width: 250px;
+    height: 250px;
+    float: right;
+    padding: 10px;
+}

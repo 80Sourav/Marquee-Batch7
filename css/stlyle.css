@@ -1,0 +1,14 @@
+p{
+    font-weight :900;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+
+}
+a{
+    color: cornflowerblue;
+    text-decoration: none;
+    font-family: cursive;
+    font-weight: bold;
+}
+#alice{
+    font-size: x-large;
+}   

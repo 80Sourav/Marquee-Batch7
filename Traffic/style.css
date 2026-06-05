@@ -1,0 +1,33 @@
+.board{
+    background-color: black;
+    border-radius: 15px;
+    margin-left: 40%;
+    margin-top: 9%;
+    width: 150px;
+    height: 315px;
+    padding: 15px;
+}
+.red{
+    
+    background-color: red;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;   
+    margin-left: 35px;
+}
+.yellow{
+    background-color: yellow;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;   
+    margin-left: 35px;
+    margin: 35px;
+}
+.green{
+    background-color: green;
+    border-radius: 50%;
+    width: 80px;
+    height: 80px;   
+    margin-left: 35px;
+    margin: 35px;
+}
